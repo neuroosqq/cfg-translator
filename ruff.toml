@@ -1,0 +1,11 @@
+line-length = 80
+
+[lint]
+select = ["E", "W", "F", "I", "N", "D", "C901", "PLR0913", "PLR2004", "PLR0915"]
+ignore = ["D203", "D213", "D104"]
+
+[lint.per-file-ignores]
+"tests/*" = ["D102", "D107"]
+
+[lint.pylint]
+max-args = 7
